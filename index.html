@@ -1,72 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Présentation-Personelle</title>
-    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <meta name="description" content="Mes Monster — une collection personnelle de canettes et bouteilles Monster Energy, jamais achetées en ligne.">
+    <title>Mes Monster — Accueil</title>
+    <link rel="icon" href="assets/img/logo/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <script type="importmap">
+      { "imports": { "three": "https://unpkg.com/three@0.160.1/build/three.module.js" } }
+    </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
-    <section class="top-page">
-        <header class="header-text">
-            <img src="img/logo/logo.png">
-            <h1>
-                Je vais vous présenter mon parcours
-            </h1>
-            <img src="img/logo/logo.png">
-        </header>
-    </section>
-    
-    <div class="barre-nav-text">
-        <nav class="menu-nav-text">
-            <ul>
-                <li class="btn">
-                    <a href="index.html">
-                        Présentation
-                    </a>
-                </li>
-                <li class="btn">
-                    <a href="cequejai.html">
-                        Celles que j'ai
-                    </a>
-                </li>
-                <li class="btn">
-                    <a href="recherche.html">
-                        Celles que je recherche
-                    </a>
-                </li>
-                <li class="btn">
-                    <a href="contact.html">
-                        Contact
-                    </a>
-                </li>
-            </ul>
-        </nav>
-    </div>
+    <nav class="rail">
+        <a class="rail-brand" href="index.html">
+            <picture>
+                <source srcset="assets/img/logo/logo.webp" type="image/webp">
+                <img src="assets/img/logo/logo.png" alt="" width="40" height="40">
+            </picture>
+        </a>
+        <ul class="rail-nav">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pages/collection.html">Collection</a></li>
+            <li><a href="pages/recherche.html">Recherche</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+        <span class="rail-mark">Monster</span>
+    </nav>
 
-    <div class="text">
-        <div class="text-princip">
-            <p>
-                Bonjour, si vous êtes içi c'est surement que les monsters vous passionnes ou que vous en recherchez. <br> <br>
-                Sachez que c'est très compliquer d'en trouver à bas prix. <br>
-                Mais bon nous sommes tous passé par là et continuerons a y passer. <br> <br>
-                Toute les monsters dans ma collection n'ont jamais étaient achetée sur internet. <br><br>
-                Tout a commencer quand j'ai commencer a boire de la monster je ne trouver aucun interet réel au monster puis, <br>
-                un jour mon petit frère c'est mit a faire la collection. Alors je me suis dit ça peut être cool de faire un defi contre lui. <br>
-                J'ai donc commencé cette collection qui aujourd'hui m'amènne a un total de 33 monsters.
-            </p>
-        </div>
-    </div>
-    
-    <div class="fin-page-text">
-        <footer>
-            <h3>
-                &copy; Les Monster De Ma Collection - 2021-2022 - All Right Reserved
-            </h3>
+    <div class="page">
+        <main id="main">
+            <section class="hero-split">
+                <div class="claw-marks"></div>
+                <div class="hero-copy">
+                    <span class="eyebrow">Collection perso</span>
+                    <h1>33 <span class="accent">Monster</span>, zéro achat en ligne.</h1>
+                    <p class="hero-lede">
+                        Bonjour, si vous êtes ici c'est sûrement que les monsters vous passionnent ou que vous en recherchez.
+                        Sachez que c'est très compliqué d'en trouver à bas prix — mais on est tous passés par là, et on continuera à y passer.
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="pages/collection.html">Voir la collection</a>
+                        <a class="btn btn-ghost" href="pages/contact.html">Me contacter</a>
+                    </div>
+                </div>
+                <div class="hero-collage" aria-hidden="true">
+                    <picture>
+                        <source srcset="assets/img/monsterg/monstermangoloco.webp" type="image/webp">
+                        <img src="assets/img/monsterg/monstermangoloco.png" alt="" loading="eager">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/img/monsterg/monsterultrared.webp" type="image/webp">
+                        <img src="assets/img/monsterg/monsterultrared.png" alt="" loading="eager">
+                    </picture>
+                    <picture>
+                        <source srcset="assets/img/monsterg/monsterassault.webp" type="image/webp">
+                        <img src="assets/img/monsterg/monsterassault.png" alt="" loading="eager">
+                    </picture>
+                </div>
+            </section>
+
+            <div class="stat-strip" data-reveal>
+                <div><strong>33</strong><span>Monsters</span></div>
+                <div><strong>0</strong><span>Achetées en ligne</span></div>
+                <div><strong>1</strong><span>Défi contre mon frère</span></div>
+            </div>
+
+            <section class="prose-block" data-reveal>
+                <div class="panel">
+                    <p>
+                        Toutes les monsters dans ma collection n'ont jamais été achetées sur internet.
+                        <br><br>
+                        Tout a commencé quand j'ai commencé à boire de la monster : je ne trouvais aucun intérêt réel au monster, puis un jour mon petit frère s'est mis à faire la collection.
+                        Alors je me suis dit que ça pouvait être cool de faire un défi contre lui.
+                        <br><br>
+                        J'ai donc commencé cette collection qui aujourd'hui m'amène à un total de 33 monsters.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; <span data-year></span> Les Monster De Ma Collection — Tous droits réservés</p>
         </footer>
     </div>
 
+    <script src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/background.js"></script>
 </body>
 </html>

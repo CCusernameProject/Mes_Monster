@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "mangoloco",
+    "name": "Monster Mango Loco",
+    "image": "monstermangoloco",
+    "alt": "Monster Mango Loco",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Chaque année, le 31 octobre, famille et amis se rassemblent pour célébrer la \"Fête des Morts\".",
+      "Souvenirs, fleurs de souci et spiritualité associés à un festin viennent ranimer les esprits des défunts qui se joignent à la fête.",
+      "Mango Loco est un mélange divin de jus exotiques qui devrait attirer les esprits les plus rebelles.",
+      "Un goût de dingue avec juste ce qu'il faut de magie Monster pour faire durer la fête pendant des jours...",
+      "Une monster avec un goût de jus de mangue"
+    ]
+  },
+  {
+    "slug": "pipelinepunch",
+    "name": "Monster Pipeline Punch",
+    "image": "monsterpipelinepunch",
+    "alt": "Monster Pipeline Punch",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Banzai Pipeline, la vague la plus célèbre du monde, sur la côte Nord d'Oahu à Hawaii, renaît pour quelques mois chaque hiver.",
+      "En l'honneur de cette extraordinaire force de la nature, on a créé Monster Pipeline Punch.",
+      "Le mélange parfait des meilleures saveurs d'Hawaii - fruit de la passion, orange et goyave, le tout \"monstérisé\" avec une dose de notre célèbre mix énergie.",
+      "Tout comme la vague qui porte son nom, elle va devenir une légende !",
+      "Une Monster avec un goût de fruit de la passion, Orange et Goyave"
+    ]
+  },
+  {
+    "slug": "redultra",
+    "name": "Monster Ultra Red",
+    "image": "monsterultrared",
+    "alt": "Monster Ultra Red",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Qui peut oublier ces chaudes journées d'été et ces nuits encore plus chaudes, pleine des promesses d'infinies possibilités ?",
+      "Avoir un petit boulot et gagner juste assez pour se lancer dans une ultime aventure avant de rentrer dans \"la vraie vie\".",
+      "Écouter son coeur et partir on ne sait où avec on ne sait qui, confiant que cela va le faire.",
+      "En hommage à tous les étés interminables de notre jeunesse débarque Ultra Red : léger, frais et rafraîchissant, avec zéro calorie et zéro sucre."
+    ]
+  },
+  {
+    "slug": "mule",
+    "name": "Monster Mule",
+    "image": "monstermule",
+    "alt": "Monster Mule",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "3 personnes entrent dans un bar à Hollywood - un vendeur de vodka russe, un vendeur de tasses en cuivre, et un brasseur de ginger beer.",
+      "La légende dit que c'est comme ça que le Moscow Mule a été inventée! Appareil photo en poche, ils partent voir d'autres bars, en prenant à chaque fois une photo du nouveau cocktail à partager avec le prochain barman, créant le buzz bien avant les réseaux sociaux. Trinquons à ces inventeurs, avec notre Monster Mule non alcoolisé, son doux goût de gingembre épicé et sa note relevée de citron vert.",
+      "Le tout, incorporé à notre mix énergie Monster pour vous secouer!",
+      "Alors partage-en un avec un ami, prends une photo et tague #MonsterMule sur Instagram pour continuer la tradition."
+    ]
+  },
+  {
+    "slug": "whiteultra",
+    "name": "Monster White Ultra",
+    "image": "monsterenergyultrawhite",
+    "alt": "Monster Energy Ultra White",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Certaines personnes sont impossibles à satisfaire.",
+      "Dès qu'elles ont obtenu ce qu'elles voulaient, elle en veulent toujours plus.",
+      "Nos pilotes et nos Monster Girls ne dérogent pas à la règle, ils nous ont glissé quelques indices dernièrement.",
+      "Ils nous ont réclamé une nouvelle Monster. Un peu moins sucrée, avec un goût plus léger, zéro calorie, mais pleine de notre mélange Monster Energy.",
+      "Bien sûr, \"white is the new black\". On y est allé à fond : Monster Energy Ultra. Unleash the Ultra Beast!"
+    ]
+  },
+  {
+    "slug": "monarch",
+    "name": "Monster Monarch",
+    "image": "monstermonarch",
+    "alt": "Monster Monarch",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Il y a cette théorie qui dit que quelque chose d'aussi infime et anodin que le battement d'ailes d'un papillon peut être l'élément déclencheur d'une tornade.",
+      "Monster Monarch, qui doit son nom à ce modeste papillon, a un goût subtil et léger avec de touches de pêche et de nectarine.",
+      "On peut penser que c'est fragile et pas très important, mais tiens-toi prêt à expérimenter ton propre \"effet papillon\" car Monarch a toute la dose du légendaire mix Monster Energy."
+    ]
+  },
+  {
+    "slug": "monsterenergy",
+    "name": "Monster Energy Original",
+    "image": "monsterenergybase",
+    "alt": "Monster Energy de base",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Enfoncez vos crocs dans une canette de MONSTER Energy, la boisson la plus diabolique de la planète.",
+      "Dans notre labo nous avons concocté une double dose de notre mixture tonifiante - âmes sensibles s'abstenir.",
+      "Bourrée d'énergie, avec ses 500ml elle tape en plein dans le mille et rechargera vos batteries jusqu'à deux fois plus qu'une boisson énergisante classique de 250ml.",
+      "MONSTER, une boisson puissante mais à la saveur douce que vous consommerez furieusement."
+    ]
+  },
+  {
+    "slug": "monsterenergymega",
+    "name": "Monster Energy Mega",
+    "image": "monsterenergymega",
+    "alt": "Monster Energy Mega",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Enfoncez vos crocs dans une canette de MONSTER Energy, la boisson la plus diabolique de la planète.",
+      "Dans notre labo nous avons concocté une double dose de notre mixture tonifiante - âmes sensibles s'abstenir.",
+      "Bourrée d'énergie, avec ses 553ml elle tape en plein dans le mille et rechargera vos batteries jusqu'à deux fois plus qu'une boisson énergisante classique de 250ml.",
+      "MONSTER, une boisson puissante mais à la saveur douce que vous consommerez furieusement.",
+      "La version mega est juste plus grande que la version original"
+    ]
+  },
+  {
+    "slug": "paradise",
+    "name": "Monster Paradise",
+    "image": "monsterenergyultraparadise",
+    "alt": "Monster Ultra Paradise",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Où se trouve le Paradis ? Un chalet au bord des pistes, une maison de campagne près d'un cours d'eau ou un luxueux loft en ville ?",
+      "Et pourquoi pas une île privée avec une plage de sable blanc, de l'eau turquoise et une petite brise tropicale ?",
+      "Monster Ultra Paradise : pur, frais, aux parfums revigorants des îles.",
+      "Détends-toi et profite. Le Paradis est partout où tu peux le trouver !"
+    ]
+  },
+  {
+    "slug": "ultrafiestamango",
+    "name": "Monster Ultra Fiesta Mango",
+    "image": "monsterultrafiestamango",
+    "alt": "Monster Ultra Fiesta Mango",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Dors plus tard, car ce soir on va faire la fiesta comme s'il n'y avait pas de mañana !",
+      "Ultra Fiesta célèbre les nuits qui se transforment en matins et les amis que nous appelons désormais familia.",
+      "Zéro sucre Ultra Fiesta mélange la saveur de mangue juteuse dans l'Ultra que nous aimons fini avec une pleine charge de notre mélange Monster Energy. De rien!"
+    ]
+  },
+  {
+    "slug": "assault",
+    "name": "Monster Assault",
+    "image": "monsterassault",
+    "alt": "Monster Assault",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Chez Monster, on ne se prend pas la tête avec la politique. On n'est pas du genre à être pour \"la Guerre\" ou contre \"la Guerre\" et on ne va pas se battre pour ça.",
+      "On a mis une déco camouflage sur la canette de la nouvelle Monster Assault parce qu'on trouve ça cool.",
+      "On va laisser la politique aux politiciens, et juste continuer à faire ce qu'on sait faire de mieux – les boissons énergisantes les plus diaboliques de la planète.",
+      "Déclare la guerre à la routine ! Chope une Monster Assault"
+    ]
+  },
+  {
+    "slug": "mixxd",
+    "name": "Monster MIXXD",
+    "image": "monstermixxd",
+    "alt": "Monster MIXXD",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Y'en a toujours un qui aime bien faire des mixs chelous pendant une soirée : Que ce soit la playlist du Dj ou un mix improbable dans un bol de punch !",
+      "Ca a fini par inspirer les gars du labo ! Ils ont sorti un tout nouveau mélange détonnant :",
+      "Voici notre tout dernier remix : Monster Punch MIXXD, parfum tropical chargé à bloc avec notre fameuse dose d'énergie. Voilà comment bien démarrer la fête, de jour comme de nuit !"
+    ]
+  },
+  {
+    "slug": "pacificpunch",
+    "name": "Monster Pacific Punch",
+    "image": "monsterpacificpunch",
+    "alt": "Monster Pacific Punch",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Non, ce n'est pas un Punch classique ! Plus léger, au goût moins sucré et plus complexe.",
+      "Une saveur aussi profonde et intense que l'Océan Pacifique qui lui donne son nom.",
+      "Bien sûr, nous y avons ajouté notre mix Monster Energy pour t'aider à hisser les voiles et à garder le cap malgré les tempêtes et les bourrasques.",
+      "Pacific Punch : l'aventure t'attend moussaillon !"
+    ]
+  },
+  {
+    "slug": "absolutlyzero",
+    "name": "Monster Absolutely Zero",
+    "image": "monsterabsolutlyzero",
+    "alt": "Monster Absolutely Zero",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Les gens ont fait exploser notre boîte mail depuis des années à force de demander un Monster sans calorie. On l'a fait et c'est pas n'importe quel soda mon pote !",
+      "Faire une boisson sans calorie et zéro sucre, assez bonne pour mériter le M de Monster n'est pas si facile.",
+      "Finalement avec un savant dosage de notre mixture monstrueuse, avec le bon édulcorant et après des centaines de testes foirés, on a réussi !",
+      "Monster Absolutely Zero, avec ses vitamines B t'aide à réduire la fatigue et te motive pour bosser plus (pour t'amuser plus, surtout), bref de quoi te sentir vraiment bien !"
+    ]
+  },
+  {
+    "slug": "espresso",
+    "name": "Monster Espresso And Milk",
+    "image": "monsterespressoandmilk",
+    "alt": "Monster Espresso Et Lait",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "Les italiens sont réputés pour la vitesse de leurs voitures, la mode et les cafés servis allongés, courts, chauds, froids, et j'en passe.",
+      "On a donc parcouru le pays pour apprendre des meilleurs baristas et on a créé notre propre café, Espresso Monster.",
+      "Espresso Monster a un triple effet : 3 doses d'expresso, du lait bien froid et le mix énergie Monster.",
+      "Parce qu'en matière de café, la bête se montre sophistiquée."
+    ]
+  },
+  {
+    "slug": "ripper",
+    "name": "Monster Ripper",
+    "image": "monsterripper",
+    "alt": "Monster Ripper",
+    "category": "cannette",
+    "secret": false,
+    "description": [
+      "C'est en allant sur le spot de la compétition Monster Energy Pipeline Pro Surf sur la côte nord d'Oahu que les parfums magiques qui embaumaient l'air nous ont inspiré le nouveau MONSTER Ripper.",
+      "Nous avons commencé par mélanger des jus tropicaux locaux auxquels nous avons ajouté la fameuse saveur MONSTER, le tout arrosé d'une bonne dose de notre puissant mélange.",
+      "MONSTER Ripper, c'est un nouvel hybride \"Jus MONSTER\" radical qui sait allier une saveur explosive au coup de fouet MONSTER qui vous plait tant."
+    ]
+  },
+  {
+    "slug": "hydrosportorange",
+    "name": "Monster Hydro Sport Orange",
+    "image": "monsterhydrosportorange",
+    "alt": "Monster HydroSport Orange",
+    "category": "bouteille",
+    "secret": false,
+    "description": [
+      "Le talent vous amène si loin, mais l'engagement vous distingue de la meute. C'est la marque de fabrique du favori des fans, l'épine dorsale de toute équipe décente.",
+      "Les greffeurs font chanter leur nom tout au long de la saison.",
+      "Si vous vous apprêtez à retrousser vos manches et à rester coincé, cette boisson est faite pour vous. Si vous voulez le mettre sur la ligne, c'est votre super carburant.",
+      "HydroSport est non gazéifié pour une consommation facile, avec une saveur revigorante, soutenu par le mélange énergétique acclamé de Monster.",
+      "Ne vous hydratez pas pour participer, prenez la boisson qui vous fera franchir la ligne."
+    ]
+  },
+  {
+    "slug": "hydrosportvert",
+    "name": "Monster Hydro Sport Verte",
+    "image": "monsterhydrosportverte",
+    "alt": "Monster HydroSport Verte",
+    "category": "bouteille",
+    "secret": false,
+    "description": [
+      "Le talent t'a amené jusqu'ici, mais c'est l'engagement qui te distinguera des autres. C'est la marque de fabrique des plus grands, la base de toute équipe respectable.",
+      "Ceux qui bossent dur ont leur nom gravés dans l'histoire.",
+      "Si tu es prêt à relever tes manches et à t'engager alors c'est une boisson pour toi. Si tu veux te dépasser, c'est ton super fuel.",
+      "HydroSport est une boisson non gazeuse et facile à boire, avec un goût rafraîchissant, et le célèbre mix Monster Energy.",
+      "Ne t'hydrate pas pour participer, prends la boisson qui t'emmènera jusqu'au bout."
+    ]
+  },
+  {
+    "slug": "hydrosportbleu",
+    "name": "Monster Hydro Sport Bleu",
+    "image": "monsterhydrosportbleu",
+    "alt": "Monster HydroSport Bleu",
+    "category": "bouteille",
+    "secret": false,
+    "description": [
+      "Le talent vous amène si loin, mais l'engagement vous distingue de la meute. C'est la marque de fabrique du favori des fans, l'épine dorsale de toute équipe décente.",
+      "Les greffeurs font chanter leur nom tout au long de la saison.",
+      "Si vous vous apprêtez à retrousser vos manches et à rester coincé, cette boisson est faite pour vous. Si vous voulez le mettre sur la ligne, c'est votre super carburant.",
+      "HydroSport est non gazéifié pour une consommation facile, avec une saveur revigorante, soutenu par le mélange énergétique acclamé de Monster."
+    ]
+  },
+  {
+    "slug": "hydrotropical",
+    "name": "Monster Hydro Tropical",
+    "image": "monsterhydrotropical",
+    "alt": "Monster Hydro Tropical",
+    "category": "bouteille",
+    "secret": true,
+    "description": [
+      "[-]-[-]- 👿 👿 👿 Il y a toujours quelques monster qui ont leur petit secret ! 👿 👿 👿 -[-]-[-]"
+    ]
+  },
+  {
+    "slug": "hydromelon",
+    "name": "Monster Hydro Melon",
+    "image": "monsterhydromelon",
+    "alt": "Monster Hydro Melon",
+    "category": "bouteille",
+    "secret": true,
+    "description": [
+      "[-]-[-]- 👿 👿 👿 Il y a toujours quelques monster qui ont leur petit secret ! 👿 👿 👿 -[-]-[-]"
+    ]
+  }
+]
